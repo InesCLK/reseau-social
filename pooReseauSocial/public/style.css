@@ -1,0 +1,256 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= GLOBAL ================= */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* ================= AUTH (LOGIN / REGISTER) ================= */
+
+body.auth {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at top left, #83574d, #b7816f);
+}
+
+/* CONTAINER */
+.auth-container,
+.login-container {
+    display: flex;
+    width: 90vw;
+    height: 90vh;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+/* LEFT IMAGE */
+.auth-left,
+.login-left {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") center/cover;
+}
+
+/* IMAGE CARD */
+.image-card {
+    width: 85%;
+    height: 85%;
+    border-radius: 20px;
+    background: url("https://images.unsplash.com/photo-1610878180933-123728745d22") center/cover;
+    box-shadow: 0 0 40px rgba(0,0,0,0.6);
+}
+
+/* RIGHT */
+.auth-right,
+.login-right {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.auth-right h2,
+.login-right h2 {
+    margin-bottom: 30px;
+}
+
+/* FORM AUTH */
+.auth-right form,
+.login-right form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+}
+
+/* INPUT AUTH */
+.auth-right input,
+.login-right input {
+    width: 75%;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    background: #f5f5f5;
+    font-size: 16px;
+}
+
+.auth-right input::placeholder,
+.login-right input::placeholder {
+    color: #666;
+}
+
+/* BUTTON */
+.main-btn {
+    width: 75%;
+    background: linear-gradient(90deg, #896060, #946a6a);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.main-btn:hover {
+    opacity: 0.9;
+}
+
+/* LINK */
+.link {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.link a {
+    color: #ff6b6b;
+    text-decoration: none;
+}
+
+/* ================= FEED (FACEBOOK STYLE) ================= */
+
+body.feed {
+    background: #f0f2f5;
+    margin: 0;
+}
+
+/* HEADER */
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    height: 60px;
+    padding: 0 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* LOGO */
+.logo {
+    color: #1877f2;
+    font-weight: bold;
+}
+
+/* SEARCH */
+.topbar-center input {
+    width: 300px;
+    padding: 8px;
+    border-radius: 20px;
+    border: none;
+    background: #f0f2f5;
+}
+
+/* NAV */
+.topbar-right ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+
+.topbar-right a {
+    text-decoration: none;
+    color: black;
+}
+
+/* LAYOUT */
+.layout {
+    display: flex;
+    max-width: 1200px;
+    margin: 20px auto;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 300px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* PHOTOS */
+.photos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5px;
+}
+
+.photos div {
+    height: 80px;
+    background: #ddd;
+    border-radius: 5px;
+}
+
+/* FEED */
+.feed-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+/* CREATE POST */
+.create-post {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    
+}
+.create-post h1 {
+    font-size: 18px;
+}
+.create-post input,
+.create-post textarea {
+    width: 100%;
+    border: none;
+    background: #f0f2f5;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.create-post textarea {
+    height: 80px;
+    resize: none;
+}
+
+.create-post input::placeholder,
+.create-post textarea::placeholder {
+    color: #65676b;
+}
+
+/* BUTTON POST */
+.create-post button {
+    width: 100%;
+    background: #1877f2;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* POSTS */
+.post {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.post h4 {
+    margin-bottom: 5px;
+}
+
+.post p {
+    color: #444;
+}
